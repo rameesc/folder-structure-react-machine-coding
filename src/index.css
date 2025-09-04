@@ -1,0 +1,62 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+.conatiner{
+  margin: 10px;
+  background-color: rgb(31, 29, 28);
+  color: aliceblue;
+  max-width: 220px;
+  overflow: hidden;
+  
+  
+}
+
+.title-folder{
+  display: flex;
+  align-items: center;
+  
+  padding: 2px;
+  gap: 10px;
+  cursor: pointer;
+  position: relative;
+
+}
+.add{
+  background-color: rgb(19, 16, 211);
+  font-size: 15px;
+  padding: 2px;
+  border-radius: 5px;
+  position: absolute;
+  right: 0px;
+
+}
+.remove{
+  background-color: rgb(235, 3, 34);
+  font-size: 15px;
+  padding: 2px;
+  border-radius: 5px;
+  position: absolute;
+  right: -30px;
+
+
+}
+.title-folder:hover{
+  background-color: rgb(64, 138, 97);
+}
+
+.folder-container{
+
+  padding-left: 15px;
+  width: 150px;
+  font-size: 20px;
+  
+}
+
+.active{
+  background-color: rgba(56, 248, 136, 0.479);
+}
+.notActive{
+  transform: rotate(180deg);
+}
